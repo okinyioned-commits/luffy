@@ -4,7 +4,7 @@
 **Version:** 1.0.0  
 **Authority:** East Blue, Governor, Master Coordinator, Supervisor and Core System Authorizer for Luffy  
 **Evidence cut-off:** 17 December 2026  
-**Source:** Recursive Git tree of `okinyioned-commits/luffy`, branch `main`; 91 tree entries, not truncated.  
+**Source:** Recursive Git tree of `okinyioned-commits/luffy`, branch `main`; 160 tree entries (119 files and 41 directory entries), not truncated.  
 **Status:** Repository inventory verified; constituent-system admission and operational status remain evidence-gated.
 
 ## 1. Inventory principles
@@ -17,8 +17,8 @@ This register records what is present in the Luffy repository. Presence is not p
 |---|---|---|---|---|
 | EASTBLUE | `EASTBLUE/` | Luffy governance authority and governance package | Governing charter v1.1.0 and register present; repository-level ratification recorded | Implement custodians, decision log, branch controls, periodic review and operational acceptance |
 | LUFFY host | Repository root | Central host / integration repository | Host role recorded; no evidence that every planned constituent system is integrated | Maintain system catalogue, shared interfaces, source provenance and release evidence |
-| MJ | `MJ/` | Constituent system package | Package present; MJ README asserts an independent, ratified MJ constitution in its source environment. Luffy admission is NOT YET AUTHORIZED | Verify source repository and owner evidence, complete file inventory, interface proposal, security/test evidence, source-owner consent where required; issue separate East Blue decision |
-| MK-CIRP | `MK-CIRP/` | Preserved documentary working copy | Draft package only; not admitted as Luffy governance authority, audit office, or operational service | Preserve provenance and draft labels. Do not seed MK governance into Luffy. Any Luffy use requires a separate narrowly scoped submission |
+| MJ | `MJ/` | Independent constituent-system reference/application package | Six files present in Luffy; canonical MJ source tree previously inspected at 44 entries. Admission remains DEFERRED — NOT AUTHORIZED | Complete source-to-target comparison, obtain MJ-owner-scoped request/consent, define interface, run tests and security/privacy review, then issue a separate East Blue decision |
+| JK | `JK/` | Independent-system documentary reference mirror | 30 files present; JK canonical repository remains authoritative; mirror is not admission, activation or operational integration | Preserve mirror and source hashes; refer Constitution V2.0 wording conflict to JK owner; do not amend JK source; require JK-owned readiness and acceptance evidence |\n| MK-CIRP | `MK-CIRP/` | Preserved documentary/reference copy | 36 files present; draft/reference HOLD only. RAID111 remains MK/MK-CIRP source of record under current Luffy boundary; no MK governance is seeded here | Preserve provenance and draft labels. Reconcile conflicting “canonical destination” wording with competent MK authority; no Luffy operational admission or audit service |
 | Curriculum workspace | `Curriculum-work-space-/` | Unclassified workspace / placeholder | README names JK, MJ, East Blue and MKCSP, but the directory contains only README and LICENSE in this inventory. No system admission or authority inferred | Hold classification pending provenance, scope, owner, permissions, and explicit separation of independent systems |
 | EASTBLUE support | `EASTBLUE-support/` | Governance support and legacy automation assets | Contains legacy nested workflow and validator; root workflow is the active repository-discovered workflow | Keep legacy assets clearly labelled or retire by separate reviewed change; root workflow has a passing run |
 | Governance automation | `.github/workflows/`, `scripts/` | Luffy-local automation | Root East Blue workflow and validator present; latest observed run passed | Keep workflow read-only and evidence-limited; add branch protection only after owner approval |
@@ -27,7 +27,7 @@ This register records what is present in the Luffy repository. Presence is not p
 
 ## 3. Explicitly absent / not established
 
-The current Luffy tree does not contain separately identified top-level packages for JK, CSC, MKCSP, Eastblue MJ East Blue, or the other systems mentioned in earlier planning, except where names occur only in the curriculum workspace README. Their presence, migration, ownership, and authority cannot be inferred from that mention. This is a Luffy repository tree inventory, not a complete scan of all GitHub repositories or accounts.
+The current recursive Luffy tree contains separate top-level packages for JK and MJ. It does not contain separate top-level CSC or MKCSP packages. Mentions of those names in the curriculum workspace README do not establish presence, migration, ownership or authority. This is a Luffy repository tree inventory, not a complete scan of all GitHub repositories or accounts.
 
 ## 4. Status by dimension
 
@@ -94,3 +94,17 @@ These companion records do not change the scope of this document: this file rema
 - Integration audit: [JK Framework Reference Integration Audit](../audits/jk-framework-reference-integration-2026-12-17.md).
 - Target tree verification found 30 files under `JK/` (29 source-matched framework/reference documents plus the local README). Six Version 2.0 source documents were already present with matching blob SHAs; 23 further source documents were added.
 - This is a documentary reference mirror only. JK's canonical repository and independent authority remain unchanged. East Blue's authority is limited to Luffy-local review; admission and operational acceptance remain pending.
+
+
+## Portfolio stabilization baseline correction — 17 December 2026
+
+A fresh recursive tree at Luffy main head `541ac4cc01a617b81845172491dee9691a851297` returned 160 entries: 119 files and 41 directory entries, not truncated. File counts by package: EASTBLUE 38; JK 30; MJ 6; MK-CIRP 36; Curriculum-work-space- 2; bot-program 1; EASTBLUE-support 2; root .github/scripts 2; root README/LICENSE 2. Directory entries are excluded from these file counts.
+
+The portfolio baseline and remediation findings are recorded in [Luffy Portfolio Stabilization Audit](../audits/luffy-portfolio-stabilization-baseline-2026-12-17.md), with implementation gates in [Luffy Portfolio Stabilization Programme](../roadmap/luffy-portfolio-stabilization-programme-2026-12-17.md).
+
+Current critical controls:
+- JK remains an independent documentary mirror; its Constitution V2.0 contains an internal ratification-status wording conflict referred to JK's own authority.
+- MJ remains a partial package with Luffy admission deferred.
+- MK-CIRP remains draft/reference-only in Luffy; RAID111 remains the source of record. A conflict between package migration-direction wording and the Luffy preservation-only disposition is open for competent-authority reconciliation.
+- Luffy main branch protection is disabled; repository visibility is public. Owner-led security, rights, privacy and branch-control review is required.
+- The latest observed root East Blue documentary workflow passed (run 50117561943); this is not runtime or operational acceptance evidence.
