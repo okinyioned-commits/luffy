@@ -126,10 +126,15 @@ def main() -> int:
         if filename not in readme:
             fail(errors, f"EASTBLUE README does not index {filename}.")
 
-    # Guard against a silent regression of the withdrawn universal owner-only gate.
-    decision = (ROOT / "governance/owner/decisions/SOA-CODE-REV-001.md").read_text(encoding="utf-8")
-    if "The rule is no longer in force" not in decision or "OCCA-02" not in decision:
-        fail(errors, "The current repository does not expose the recorded SOA-CODE-REV-001 safeguard.")
+    # Verify Luffy-local authority boundaries directly in the ratified East Blue charter.
+    charter = (EASTBLUE / "governance/core-system-authorization-charter.md").read_text(encoding="utf-8")
+    for safeguard in (
+        "does not grant East Blue ownership",
+        "MK governance is not established or seeded",
+        "hold and escalation",
+    ):
+        if safeguard not in charter:
+            fail(errors, f"East Blue charter is missing authority-boundary safeguard: {safeguard}")
 
     if errors:
         print("EASTBLUE static register validation: FAILED")
