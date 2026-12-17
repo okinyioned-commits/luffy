@@ -79,3 +79,10 @@ These companion records do not change the scope of this document: this file rema
 - BOT PROGRAM: 125-entry tree. It is a software platform, not an institutional authority. Its copied MK Constitution blob matches RAID111 exactly, but its copied MK-CIRP roadmap differs from RAID111's canonical blob and requires provenance/version reconciliation.
 - JK: 125-entry tree. JK V2.0 is adopted as its independent internal framework; 18 divisions are designed and 0 activated. JK remains controlled establishment / not operationally accepted.
 - No source repository was modified; no migration or admission was certified. Branch metadata reported protection disabled on the inspected main branches.
+
+
+## Additional source repository triage — 17 December 2026
+
+- Read-only triage recorded in [bot-program and Curriculum-work-space- repository review](../audits/source-repository-triage-bot-program-curriculum-workspace-2026-12-17.md).
+- `bot-program`: 1 tree entry (LICENSE only). `Curriculum-work-space-`: 2 entries (LICENSE and a one-line README describing systems). Neither contains sufficient system content or provenance to support migration/admission.
+- No source repository was modified; both remain unclassified/content-insufficient pending further evidence.
