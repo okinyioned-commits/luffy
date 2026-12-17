@@ -86,3 +86,11 @@ These companion records do not change the scope of this document: this file rema
 - Read-only triage recorded in [bot-program and Curriculum-work-space- repository review](../audits/source-repository-triage-bot-program-curriculum-workspace-2026-12-17.md).
 - `bot-program`: 1 tree entry (LICENSE only). `Curriculum-work-space-`: 2 entries (LICENSE and a one-line README describing systems). Neither contains sufficient system content or provenance to support migration/admission.
 - No source repository was modified; both remain unclassified/content-insufficient pending further evidence.
+
+
+## JK framework reference integration — 17 December 2026
+
+- JK's adopted Version 2.0 constitutional, governance, operational, research-intelligence, records and implementation frameworks are mirrored under [JK/](../../JK/README.md).
+- Integration audit: [JK Framework Reference Integration Audit](../audits/jk-framework-reference-integration-2026-12-17.md).
+- Target tree verification found 30 files under `JK/` (29 source-matched framework/reference documents plus the local README). Six Version 2.0 source documents were already present with matching blob SHAs; 23 further source documents were added.
+- This is a documentary reference mirror only. JK's canonical repository and independent authority remain unchanged. East Blue's authority is limited to Luffy-local review; admission and operational acceptance remain pending.
