@@ -54,3 +54,12 @@ The current Luffy tree does not contain separately identified top-level packages
 ## 6. Review note
 
 This inventory is a snapshot of the Luffy repository only. It must be updated after every material migration, admission, integration, retirement or repository restructuring. The inventory does not itself authorize access to external repositories or any operational change.
+
+## 7. Portfolio-level companion register
+
+The account-accessible GitHub portfolio snapshot is maintained separately in `EASTBLUE/registers/github-account-wide-repository-register.md`. Its audit method and dated enumeration run are recorded in:
+
+- `EASTBLUE/audits/github-account-wide-inventory-protocol.md`
+- `EASTBLUE/audits/github-account-wide-inventory-run-2026-12-17.md`
+
+These companion records do not change the scope of this document: this file remains the inventory of the Luffy repository itself. The portfolio register records 21 repositories returned for the two connected GitHub identities on 17 December 2026. Repository content inspection, provenance verification, migration comparison, admission and operational acceptance remain separate evidence-gated activities.
