@@ -4,13 +4,13 @@ on:
   pull_request:
     paths:
       - "EASTBLUE/**"
-      - "EASTBLUE-support/scripts/validate_eastblue_registers.py"
+      - "scripts/validate_eastblue_registers.py"
       - ".github/workflows/eastblue-governance.yml"
   push:
     branches: [main]
     paths:
       - "EASTBLUE/**"
-      - "EASTBLUE-support/scripts/validate_eastblue_registers.py"
+      - "scripts/validate_eastblue_registers.py"
       - ".github/workflows/eastblue-governance.yml"
   workflow_dispatch:
 
