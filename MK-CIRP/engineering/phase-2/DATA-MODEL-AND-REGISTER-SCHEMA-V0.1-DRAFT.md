@@ -4,7 +4,9 @@
 **Version:** 0.1.0-draft  
 **Status:** Proposed logical schema — not approved for live records  
 **Work package:** Phase 2 / Roadmap Stage 6  
-**Source of record:** RAID111
+**Designated destination:** `okinyioned-commits/luffy/MK-CIRP`  
+**Origin and historical provenance:** `obedokinyi168-lgtm/Raid111`  
+**Migration scope:** non-constitutional MK-CIRP material only; constitutional instruments are excluded.
 
 ## 1. Purpose and controls
 

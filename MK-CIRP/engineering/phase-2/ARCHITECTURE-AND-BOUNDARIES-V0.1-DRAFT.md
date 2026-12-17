@@ -6,7 +6,9 @@
 **Work package:** Phase 2 / Roadmap Stage 6 (repository and technical architecture)  
 **Authority boundary:** MK Constitution V1.0; ratified MK Independent Compliance and Audit Charter V1.0; MK-CIRP-DEC-001; MK-CIRP-DEC-002  
 **Working copy:** `okinyioned-commits/luffy/MK-CIRP`  
-**Source of record:** `obedokinyi168-lgtm/Raid111`
+**Designated destination:** `okinyioned-commits/luffy/MK-CIRP`  
+**Origin and historical provenance:** `obedokinyi168-lgtm/Raid111`  
+**Migration scope:** non-constitutional MK-CIRP material only; constitutional instruments are excluded.
 
 ## 1. Purpose
 
@@ -93,13 +95,12 @@ MK-CIRP's mandatory audit universe remains MATRIX 1–8. JK is an independent ex
 13. Close only with verified evidence or an authorised residual-risk decision.
 14. Publish reports only to approved recipients and within approved classification.
 
-## 6. System boundaries
+## 6. Repository and authority boundaries
 
-- MK-CIRP is governed under MK constitutional instruments and valid MK decisions.
-- Eastblue may coordinate the Luffy-hosted working copy; it does not acquire MK constitutional amendment, ratification, appointment or reserved decision powers.
-- RAID111 remains the MK-CIRP source of record until a competent MK authority formally changes that arrangement.
-- The Luffy copy is a controlled engineering workspace and is not a substitute for source approval.
-- MATRIX 1–8 are the mandatory audit universe under MK-CIRP-DEC-002.
+- Luffy is the designated canonical administrative and development home for non-constitutional MK-CIRP content after item-level migration and verification.
+- All MK constitutional instruments are excluded from this migration and remain preserved at their originating source. This repository direction does not amend them or transfer powers reserved by them.
+- RAID111 is retained as the historical provenance source; no source history or records are to be deleted or rewritten.
+- MATRIX 1–8 remain the mandatory audit universe under MK-CIRP-DEC-002.
 - JK is excluded from mandatory audits; voluntary work requires separate written acceptance.
 - BOT PROGRAM remains outside this system's operating scope.
 
