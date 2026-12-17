@@ -1,0 +1,40 @@
+name: EASTBLUE register integrity
+
+on:
+  pull_request:
+    paths:
+      - "EASTBLUE/**"
+      - "governance/owner/decisions/SOA-CODE-REV-001.md"
+      - "scripts/validate_eastblue_registers.py"
+      - ".github/workflows/eastblue-register-validation.yml"
+  push:
+    branches:
+      - main
+    paths:
+      - "EASTBLUE/**"
+      - "governance/owner/decisions/SOA-CODE-REV-001.md"
+      - "scripts/validate_eastblue_registers.py"
+      - ".github/workflows/eastblue-register-validation.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: eastblue-register-validation-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate-registers:
+    name: Validate EASTBLUE documentary controls
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run static register validation
+        run: python scripts/validate_eastblue_registers.py
