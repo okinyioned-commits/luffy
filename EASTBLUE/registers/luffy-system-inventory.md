@@ -63,3 +63,11 @@ The account-accessible GitHub portfolio snapshot is maintained separately in `EA
 - `EASTBLUE/audits/github-account-wide-inventory-run-2026-12-17.md`
 
 These companion records do not change the scope of this document: this file remains the inventory of the Luffy repository itself. The portfolio register records 21 repositories returned for the two connected GitHub identities on 17 December 2026. Repository content inspection, provenance verification, migration comparison, admission and operational acceptance remain separate evidence-gated activities.
+
+
+## Source repository inspection — 17 December 2026
+
+- Read-only RAID111 and MJ repository inspection recorded in [Source Repository Inspection](../audits/source-repository-inspection-2026-12-17.md).
+- RAID111: 596-entry recursive tree inspected; MK and MK-CIRP remain in RAID111. MK-CIRP implementation remains stage-gated and not operational.
+- MJ: 44-entry recursive tree inspected; MJ Constitution V1.0 is ratified and independent. Prototype code is committed but tests are not recorded as run; no production deployment or operational acceptance is established.
+- No source repository was modified and no migration or admission was certified.
