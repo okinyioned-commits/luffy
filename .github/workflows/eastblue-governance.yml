@@ -34,4 +34,4 @@ jobs:
         with:
           python-version: "3.12"
       - name: Run read-only register validator
-        run: python EASTBLUE-support/scripts/validate_eastblue_registers.py
+        run: python scripts/validate_eastblue_registers.py
