@@ -1,0 +1,56 @@
+# Luffy System and Repository Component Inventory
+
+**Register ID:** EB-REG-LUFFY-INV-001  
+**Version:** 1.0.0  
+**Authority:** East Blue, Governor, Master Coordinator, Supervisor and Core System Authorizer for Luffy  
+**Evidence cut-off:** 17 December 2026  
+**Source:** Recursive Git tree of `okinyioned-commits/luffy`, branch `main`; 91 tree entries, not truncated.  
+**Status:** Repository inventory verified; constituent-system admission and operational status remain evidence-gated.
+
+## 1. Inventory principles
+
+This register records what is present in the Luffy repository. Presence is not proof of source ownership, constitutional authority, migration completeness, integration, execution, deployment, testing, or acceptance. Unknown facts remain UNKNOWN / NOT VERIFIED. East Blue governs Luffy-local admission and integration decisions; it does not acquire authority over external repositories or rewrite a constituent system's own constitution.
+
+## 2. Repository-level inventory
+
+| Component | Repository path | Classification | Current Luffy disposition | Evidence / next action |
+|---|---|---|---|---|
+| EASTBLUE | `EASTBLUE/` | Luffy governance authority and governance package | Governing charter v1.1.0 and register present; repository-level ratification recorded | Implement custodians, decision log, branch controls, periodic review and operational acceptance |
+| LUFFY host | Repository root | Central host / integration repository | Host role recorded; no evidence that every planned constituent system is integrated | Maintain system catalogue, shared interfaces, source provenance and release evidence |
+| MJ | `MJ/` | Constituent system package | Package present; MJ README asserts an independent, ratified MJ constitution in its source environment. Luffy admission is NOT YET AUTHORIZED | Verify source repository and owner evidence, complete file inventory, interface proposal, security/test evidence, source-owner consent where required; issue separate East Blue decision |
+| MK-CIRP | `MK-CIRP/` | Preserved documentary working copy | Draft package only; not admitted as Luffy governance authority, audit office, or operational service | Preserve provenance and draft labels. Do not seed MK governance into Luffy. Any Luffy use requires a separate narrowly scoped submission |
+| Curriculum workspace | `Curriculum-work-space-/` | Unclassified workspace / placeholder | README names JK, MJ, East Blue and MKCSP, but the directory contains only README and LICENSE in this inventory. No system admission or authority inferred | Hold classification pending provenance, scope, owner, permissions, and explicit separation of independent systems |
+| EASTBLUE support | `EASTBLUE-support/` | Governance support and legacy automation assets | Contains legacy nested workflow and validator; root workflow is the active repository-discovered workflow | Keep legacy assets clearly labelled or retire by separate reviewed change; root workflow has a passing run |
+| Governance automation | `.github/workflows/`, `scripts/` | Luffy-local automation | Root East Blue workflow and validator present; latest observed run passed | Keep workflow read-only and evidence-limited; add branch protection only after owner approval |
+| bot-program | `bot-program/` | Unclassified ancillary package | Inventory shows LICENSE only; no operational system established | No authorization or execution claim; classify only after contents and provenance are verified |
+| Curriculum license | `Curriculum-work-space-/LICENSE` | Legal/documentation artifact | Present; scope and relationship to workspace content not independently reviewed | Review license provenance before reuse or distribution |
+
+## 3. Explicitly absent / not established
+
+The current Luffy tree does not contain separately identified top-level packages for JK, CSC, MKCSP, Eastblue MJ East Blue, or the other systems mentioned in earlier planning, except where names occur only in the curriculum workspace README. Their presence, migration, ownership, and authority cannot be inferred from that mention. This is a Luffy repository tree inventory, not a complete scan of all GitHub repositories or accounts.
+
+## 4. Status by dimension
+
+| Dimension | Current finding |
+|---|---|
+| Repository presence | Verified for the paths listed above |
+| Source provenance | Partially documented; independent source verification remains pending |
+| Constituent-system admission | No new admissions issued by this inventory |
+| Cross-system integration | Not established by directory presence |
+| Runtime / deployment | UNKNOWN unless separate execution evidence exists |
+| Security and privacy acceptance | Not established by this inventory |
+| Operational acceptance | Not established for constituent packages |
+| East Blue governance workflow | Documentary validator passed in GitHub Actions run 50097913183 |
+
+## 5. Required action sequence
+
+1. Obtain and verify source repository references and competent source-owner contacts for each proposed constituent system.
+2. Require each proposer to submit the system authorization decision template.
+3. Review constitutional compatibility, scope, data access, interfaces, security, dependencies, test evidence and rollback.
+4. Record APPROVE, CONDITIONAL, DEFER, REJECT or HOLD in the decision log; no implicit approvals.
+5. Only after an approval, coordinate a scoped implementation through reviewed pull requests and separately verify it.
+6. Preserve independent systems and source repositories; do not claim a migration or transfer without complete tree comparison and source-owner authorization.
+
+## 6. Review note
+
+This inventory is a snapshot of the Luffy repository only. It must be updated after every material migration, admission, integration, retirement or repository restructuring. The inventory does not itself authorize access to external repositories or any operational change.
