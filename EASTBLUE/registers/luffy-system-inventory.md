@@ -71,3 +71,11 @@ These companion records do not change the scope of this document: this file rema
 - RAID111: 596-entry recursive tree inspected; MK and MK-CIRP remain in RAID111. MK-CIRP implementation remains stage-gated and not operational.
 - MJ: 44-entry recursive tree inspected; MJ Constitution V1.0 is ratified and independent. Prototype code is committed but tests are not recorded as run; no production deployment or operational acceptance is established.
 - No source repository was modified and no migration or admission was certified.
+
+
+## BOT PROGRAM and JK source inspection — 17 December 2026
+
+- Read-only findings recorded in [BOT PROGRAM and JK Source Repository Inspection](../audits/source-repository-inspection-bot-program-jk-2026-12-17.md).
+- BOT PROGRAM: 125-entry tree. It is a software platform, not an institutional authority. Its copied MK Constitution blob matches RAID111 exactly, but its copied MK-CIRP roadmap differs from RAID111's canonical blob and requires provenance/version reconciliation.
+- JK: 125-entry tree. JK V2.0 is adopted as its independent internal framework; 18 divisions are designed and 0 activated. JK remains controlled establishment / not operationally accepted.
+- No source repository was modified; no migration or admission was certified. Branch metadata reported protection disabled on the inspected main branches.
