@@ -1,17 +1,12 @@
-# LUFFY
+# Repository Baseline Relocated
 
-LUFFY is the sole governing and hosting framework for this repository.
+The governance baseline and system lifecycle documentation previously held in this repository have been transferred to the canonical East Blue repository:
 
-All systems created here are established under Luffy's authority and governance. No former framework or subsystem has governing authority over Luffy.
+- Destination repository: [okinyioned-commits/EAST-BLUE](https://github.com/okinyioned-commits/EAST-BLUE)
+- System identity: **Luffy**
+- Canonical governance directory: `LUFFY/`
+- Historical East Blue source records: `LUFFY/source-records/RAID111/EASTBLUE/`
 
-## Core principles
-- Luffy is the sole repository-level authority.
-- New systems are created only through Luffy's documented establishment process.
-- Each system receives a unique identifier, purpose, owner/custodian, status, scope, and version.
-- Changes are traceable, reviewable, and tested.
-- This cleanup does not modify external repositories.
+The destination contains the governance charter, lifecycle standard, system register, mandate and architecture, governance procedures, security controls, audit and assurance framework, implementation roadmap, migration provenance, and the archived RAID111 East Blue document collection.
 
-## Governance
-- [Luffy Governance Charter](LUFFY/governance-charter.md)
-- [System Register](LUFFY/system-register.md)
-- [System Lifecycle Standard](LUFFY/system-lifecycle.md)
+This repository is no longer the canonical home for that governance baseline. Its remaining content, including the LICENSE file, is retained. No external repository authority is changed by this notice.
