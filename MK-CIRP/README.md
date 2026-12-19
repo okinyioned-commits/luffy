@@ -1,51 +1,34 @@
-# MK-CIRP — Luffy-Controlled Framework and Implementation Package
+# MK-CIRP — Luffy Canonical Non-Constitutional Package
 
-**Package status:** CONTROLLED DRAFT — NOT RATIFIED AS A FRAMEWORK, NOT STAFFED, NOT DEPLOYED, NOT OPERATIONALLY ACTIVATED  
-**Draft baseline:** 0.1.0-draft  
-**Baseline date:** 17 December 2026  
-**Designated destination:** `okinyioned-commits/luffy/MK-CIRP/`  
-**Migration direction:** `MK-CIRP-MIG-2026-12-17-001`  
-**Origin and historical provenance:** `obedokinyi168-lgtm/Raid111`
+**Repository:** `okinyioned-commits/luffy`  
+**Package:** `MK-CIRP/`  
+**Migration status:** 111/111 eligible source files verified on the migration branch; canonical publication follows merge of PR #2.  
+**Origin:** `obedokinyi168-lgtm/Raid111` (preserved historical provenance).
 
-## Purpose and repository direction
+## Repository direction
 
-This folder is the controlled MK-CIRP framework and implementation package in Luffy. The user has directed that Luffy become the canonical administrative and development home for MK-CIRP non-constitutional content, records, technical materials, registers, implementation evidence and related code, subject to complete inventory and verification.
+Luffy is the designated canonical administrative and development home for MK-CIRP and associated MK non-constitutional governance, decision, audit, implementation, register, technical and code materials. The complete source reconciliation is recorded in `MIGRATION-INVENTORY-2026-12-17.md`.
 
-**All MK constitutional instruments are excluded from this migration.** The MK Constitution V1.0, ratified MK Independent Compliance and Audit Charter V1.0, and any other constitutional or constitutionally reserved instrument remain preserved in their originating source repository. This migration direction is not a constitutional amendment and does not claim to transfer or amend powers reserved by those instruments.
+**All MK constitutions and constitutional instruments are excluded.** No MK constitution, constitutional charter, amendment proposal or constitutional authority reconciliation is included in this package. The migration does not amend or replace those instruments.
 
-## Controlling status
+## Package structure
 
-1. MK-CIRP-DEC-001 records authority to develop the framework and initiate/schedule work within its then-authorised MK scope, subject to its stated limits and applicable access approvals.
-2. MK-CIRP-DEC-002 prospectively limits mandatory MK-CIRP audit scope to MK constituent MATRIX 1–8 and excludes independent JK (formerly MATRIX 9). A voluntary JK engagement requires JK's separate written acceptance and agreed safeguards.
-3. The MK-CIRP framework, establishment instruments, division mandates, manuals, templates and register designs remain drafts/review drafts unless an authenticated competent-authority approval is recorded.
-4. No division is established by this package; no officer is appointed; no unrestricted access, intrusive testing, production change, expenditure, or compulsory access is granted.
-5. No application, live register service, completed MATRIX baseline audit, pilot, or operational activation is represented as complete.
+- `docs/MK/` — MK-CIRP framework, decisions, mandates, audit manuals, registers and supporting MK documents.
+- `engineering/phase-2/` — architecture, data model, security and build/test review drafts.
+- `source/` — preserved non-constitutional source files from RAID111 with original relative paths.
+- `audit/` — working templates and non-constitutional audit materials.
+- `MIGRATION-DIRECTION-2026-12-17.md` — user-directed destination and constitutional exclusions.
+- `MIGRATION-INVENTORY-2026-12-17.md` — item-level source/destination SHA reconciliation.
 
-## Package map
+## Governance boundaries
 
-- `docs/MK/` — framework, review, decision, establishment, roadmap, manual, mandate and register drafts.
-- `audit/MK-CIRP/` — proposed charter and working templates.
-- `engineering/phase-2/` — technical architecture and engineering review drafts.
-- `DRAFT-CONTROL-BASELINE.md` — controlling draft-state, version, change and release rules for this Luffy copy.
-- `MIGRATION-DIRECTION-2026-12-17.md` — scope, destination, constitutional exclusions and provenance controls.
-
-## Draft-state vocabulary
-
-Use these states distinctly: **drafted → reviewed → submitted → approved/ratified → implemented → tested → independently verified → activated**. A state advances only when its required evidence and competent decision are recorded. A Git commit proves only a repository change.
-
-## Preservation and boundaries
-
-- Exclude all MK constitutional instruments from the Luffy migration; retain them at their originating source.
-- Preserve source decisions, originating MATRIX instruments, repository history and historical status.
-- RAID111 remains the historical provenance source. Luffy is the designated administrative and development destination for non-constitutional MK-CIRP content, with canonical status becoming effective only item-by-item after verified migration.
+- Preserve the status of every source instrument. A GitHub copy or commit is not an approval or ratification.
+- MK constitutional instruments are excluded and remain in their originating repository.
+- RAID111 remains intact as historical provenance; no source history is deleted or rewritten.
+- The mandatory MK-CIRP audit universe remains MATRIX 1–8. JK/MATRIX 9 is not placed under mandatory MK-CIRP jurisdiction.
 - BOT PROGRAM remains excluded from the MK-CIRP operating package.
-- JK remains outside mandatory audit jurisdiction; MATRIX 1–8 remain the mandatory MK audit universe, subject to approved scope, access and evidence safeguards.
-- Do not silently rewrite historical decisions or treat draft proposals as approvals.
+- No appointments, unrestricted access, intrusive testing, production changes or operational activation are implied by repository migration.
 
-## Current disposition
+## Operational status
 
-The Luffy destination and non-constitutional migration scope have been user-directed and recorded. The complete migration is **not yet verified**. Framework ratification, establishment approvals, division mandates, appointments/delegations, operational information-governance controls, live registers, software, security testing, pilot, baseline audits and activation remain open or unverified.
-
-## Change control
-
-Changes must be traceable, limited to the authorised scope, and must not imply authority that has not been granted. Constitutional instruments are excluded from this migration. Preserve source path, source revision/commit, retrieval date, destination path and verification evidence for every migrated item. Keep the version label at `0.1.0-draft` until a competent authority approves a formal release.
+The content migration is verified. Framework ratification, establishment approvals, appointments/delegations, information-governance controls, live registers, software build and assurance, pilot, baseline audits and operational activation remain separate gates and must not be reported as complete without their own evidence and competent decisions.
