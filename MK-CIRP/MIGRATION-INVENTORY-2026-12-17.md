@@ -4,7 +4,7 @@
 **Source:** `obedokinyi168-lgtm/Raid111@main`  
 **Destination:** `okinyioned-commits/luffy`  
 **Branch:** `mk-cirp/nonconstitutional-migration`  
-**Status:** <b>TRANSFER VERIFIED ON BRANCH — AWAITING MERGE</b>
+**Status:** <b>TRANSFER VERIFIED AND PUBLISHED ON MAIN</b>
 
 ## Result
 
@@ -149,4 +149,4 @@ A source-tree scan identified **111 in-scope non-constitutional MK files**. All 
 Content reconciliation: **PASS (111/111 exact blob matches)**.  
 Constitutional exclusions: **PASS (6/6 excluded from destination)**.  
 RAID111 preservation: **PASS (no source write operations performed)**.  
-Canonical publication: **pending PR merge**.
+Canonical publication: **PASS — published on main**.
