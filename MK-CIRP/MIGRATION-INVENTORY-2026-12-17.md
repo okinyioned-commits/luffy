@@ -1,129 +1,66 @@
-# MK-CIRP Non-Constitutional Migration Inventory
+# MK Non-Constitutional Migration Inventory
 
 **Source:** `obedokinyi168-lgtm/Raid111@main`  
-**Destination:** `okinyioned-commits/luffy/MK-CIRP/source/`  
-**Status:** IN PROGRESS — item-level transfer and verification required
+**Destination:** `okinyioned-commits/luffy/MK-CIRP/`  
+**Migration branch:** `mk-cirp/nonconstitutional-migration`  
+**Status:** IN PROGRESS — DO NOT MARK COMPLETE
 
-This corrected inventory supersedes the earlier path-limited count. It covers MK system, MK-CIRP, MK governance/decisions, MK implementation, audit, operations, registers, schemas, integrations and build tooling. It does not include unrelated research project content merely because its filename contains “MK”.
+## Corrected scope
 
-## Eligible source files (110)
-- `MK-SYSTEM.md` | source SHA `b1bc7f5fc4230498967185f8f70304d1a26cb838` | PENDING
-- `audit/MK-CIRP/AUDIT-PLAN-TEMPLATE.md` | source SHA `be0127fee04809f6b13a6fed60a266264cc12243` | PENDING
-- `audit/MK-CIRP/FINDING-AND-CORRECTIVE-ACTION-TEMPLATE.md` | source SHA `1f4730451b20f1d32fdbd75971dfd84896707b44` | PENDING
-- `audit/MK-CIRP/README.md` | source SHA `db1b95bd4e7894cf2911e5abdd45a675197d32b2` | PENDING
-- `audit/MK-FULL-SYSTEM-SCREENING-AND-RECTIFICATION-REPORT-2026-12-17.md` | source SHA `43b3d9163e36026aa2ddb0ad3826e64cd32c6008` | PENDING
-- `audit/MK-SYSTEM-CORRECTIVE-ACTION-REGISTER-AND-TEST-PLAN-2026-12-17.md` | source SHA `f7ebe1037bcc243e505f9dacfb88f4f4e44b470e` | PENDING
-- `audit/implementation/MK_MATRIX_1-8_PARALLEL_COMPLETION_AND_IMPLEMENTATION_REGISTER_V0.1_DRAFT.md` | source SHA `bad42d420ace3b6cbdf6e4ff3e08c542515c749e` | PENDING
-- `audit/implementation/MK_MATRIX_1-8_PARALLEL_EXECUTION_EVIDENCE_RECONCILIATION_V0.1_DRAFT.md` | source SHA `30193f339ff8e7a96636ab9fa61ad52b9fd93d8d` | PENDING
-- `audit/source-recovery/MK_MATRIX_1-8_PRIMARY_SOURCE_RECOVERY_AND_CONTROLLED_IMPORT_UPDATE_V0.2_DRAFT.md` | source SHA `c58146e8806942844e63af12e534f4a0d72dfcb4` | PENDING
-- `audit/testing/MK_MATRIX_1-8_NONPRODUCTION_TEST_ENVIRONMENT_AND_ASSURANCE_BLUEPRINT_V0.1_DRAFT.md` | source SHA `a7ae4cac87bd158348753c5e52a27fba49b2f9bc` | PENDING
-- `docs/MK/APPOINTMENT_AND_DELEGATION_REGISTERS_V1.0_APPROVED_TEMPLATES.md` | source SHA `dbf11fd5085d38acbdab9f5dee356d0f63977957` | PENDING
-- `docs/MK/APPOINTMENT_AND_DELEGATION_REGISTERS_V1.0_TEMPLATES.md` | source SHA `84f3e92c4c22b1966ed3f13638ad3760f1e03bcc` | PENDING
-- `docs/MK/CENTRAL_EXECUTIVE_SECRETARIAT_PROCEDURES_V1.0_DRAFT.md` | source SHA `4a4005c93e0112606c51aa2af9bce80a68639a8c` | PENDING
-- `docs/MK/CENTRAL_EXECUTIVE_SECRETARIAT_PROCEDURES_V1.0_RATIFIED.md` | source SHA `6527e241383f93fb7e9d683ebeb644b7d4afb12a` | PENDING
-- `docs/MK/CENTRAL_GOVERNANCE_AND_ORGANIZATIONAL_STRUCTURE_V1.0_DRAFT.md` | source SHA `6ad224d2eff5f8f3f14ded55abf9219a1b025ac6` | PENDING
-- `docs/MK/CENTRAL_GOVERNANCE_AND_ORGANIZATIONAL_STRUCTURE_V1.0_RATIFIED.md` | source SHA `608eef9cb778872d23f41f62340ac002556587d9` | PENDING
-- `docs/MK/CENTRAL_GOVERNANCE_COUNCIL_CHARTER_V1.0_DRAFT.md` | source SHA `428ae9c6eaa541c5e063488851f34f9e1909dcc6` | PENDING
-- `docs/MK/CENTRAL_GOVERNANCE_COUNCIL_CHARTER_V1.0_RATIFIED.md` | source SHA `3b8ed0adb1ccce9d8db95cccb3a69f9fdae55ced` | PENDING
-- `docs/MK/MASTER_GOVERNANCE_AND_INTEGRATION_REGISTER_V1.0.md` | source SHA `fe834af7c65322859b67d0ecb01db67a8f5cf1a4` | PENDING
-- `docs/MK/MASTER_GOVERNANCE_AND_INTEGRATION_REGISTER_V1.1.md` | source SHA `ebf5d5b317d6da38e71b80aa5c0a53bb621b08a6` | PENDING
-- `docs/MK/MASTER_GOVERNANCE_AND_INTEGRATION_REGISTER_V1.2.md` | source SHA `a0636f526e748c7b664f8b73196a2e039b26c313` | PENDING
-- `docs/MK/MASTER_GOVERNANCE_AND_INTEGRATION_REGISTER_V1.3.md` | source SHA `c0c95ff1712ad7d31460d9c6f424831707b9313d` | PENDING
-- `docs/MK/MASTER_GOVERNANCE_AND_INTEGRATION_REGISTER_V1.4.md` | source SHA `2a304575aa969a08fe88f7d2e34bc444bd318572` | PENDING
-- `docs/MK/MASTER_GOVERNANCE_AND_INTEGRATION_REGISTER_V1.5.md` | source SHA `07fcbb06c7060373ba0cb5edd2f9d829643c3213` | PENDING
-- `docs/MK/MASTER_GOVERNANCE_AND_INTEGRATION_REGISTER_V1.6.md` | source SHA `0ce9829365f2edeeb505a997a5b2674d9ebb3535` | PENDING
-- `docs/MK/MASTER_GOVERNANCE_AND_INTEGRATION_REGISTER_V1.7.md` | source SHA `631e3093c72408818440dbf48d022a51300f04d9` | PENDING
-- `docs/MK/MATRIX_1_CONSTITUENT_SYSTEM_EVIDENCE_AND_COMPLIANCE_AUDIT_V1.0.md` | source SHA `4199f7c76bdd931cf0217de416842a8f49984648` | PENDING
-- `docs/MK/MATRIX_2_CONSTITUENT_SYSTEM_EVIDENCE_AND_COMPLIANCE_AUDIT_V1.0.md` | source SHA `db5b0f78503a708ff0f3bf7786605d57a1a5db6e` | PENDING
-- `docs/MK/MATRIX_3_CONSTITUENT_SYSTEM_EVIDENCE_AND_COMPLIANCE_AUDIT_V1.0.md` | source SHA `bb54d2015e70636ea7a2da4f47894f55f726e4ff` | PENDING
-- `docs/MK/MATRIX_4_CONSTITUENT_SYSTEM_EVIDENCE_AND_COMPLIANCE_AUDIT_V1.0.md` | source SHA `f003f027805cbe6c8725fdc3a113717c4a4ddaec` | PENDING
-- `docs/MK/MATRIX_5_CONSTITUENT_SYSTEM_EVIDENCE_AND_COMPLIANCE_AUDIT_V1.0.md` | source SHA `29ddc90bb37d578cadf98994fdc36026486486c0` | PENDING
-- `docs/MK/MATRIX_6_CONSTITUENT_SYSTEM_EVIDENCE_AND_COMPLIANCE_AUDIT_V1.0.md` | source SHA `6fab4eea471d08f554c112e77f191a6b09eeea5a` | PENDING
-- `docs/MK/MATRIX_7_CONSTITUENT_SYSTEM_EVIDENCE_AND_COMPLIANCE_AUDIT_V1.0.md` | source SHA `d9b2e349bc0fa1d9b942a52b36130e0a36f5069c` | PENDING
-- `docs/MK/MATRIX_8_CONSTITUENT_SYSTEM_EVIDENCE_AND_COMPLIANCE_AUDIT_V1.0.md` | source SHA `0b2f2fc225a395af12cac2b1de9597e5b22991cb` | PENDING
-- `docs/MK/MK-SYSTEM-DIMENSIONAL-ARCHITECTURE-AND-RESEARCH-ANALYSIS-PROCEDURE-V1.0-DRAFT.md` | source SHA `5b939ed23ee676b48d4e22ebf18c972a460e8123` | PENDING
-- `docs/MK/MK_CIRP_AUDIT_MANUAL_V1.0_REVIEW_DRAFT.md` | source SHA `b80231779152dc427ebd19336d83fc396008c28f` | PENDING
-- `docs/MK/MK_CIRP_AUDIT_UNIVERSE_REGISTER_V1.0_REVIEW_DRAFT.md` | source SHA `73455b864ec1469981162cfa4a30c08a4725be48` | PENDING
-- `docs/MK/MK_CIRP_CONTROLLED_AUDIT_REGISTERS_V1.0_REVIEW_DRAFT.md` | source SHA `ef176a490c2f272995e271beb8fc80fa9d916f8a` | PENDING
-- `docs/MK/MK_CIRP_DECISION_MK-CIRP-DEC-001.md` | source SHA `38036dc0d2a11be2614d8f2cd9f85dabc95d38b4` | PENDING
-- `docs/MK/MK_CIRP_DECISION_MK-CIRP-DEC-002.md` | source SHA `2958bc092dbd61eca91d1cc786c745218e9563d9` | PENDING
-- `docs/MK/MK_CIRP_DIVISION_MANDATES_V1.0_CONSOLIDATED_APPROVAL_DRAFT.md` | source SHA `02f79d73a19cc41d648e66aa0eede119c2fae404` | PENDING
-- `docs/MK/MK_CIRP_DIVISION_MANDATES_V1.0_REVIEW_DRAFT.md` | source SHA `222f045ff5e9b2d2e6aadad54f77dc221ee28d4e` | PENDING
-- `docs/MK/MK_CIRP_ESTABLISHMENT_BLUEPRINT_V1.0_REVIEW_DRAFT.md` | source SHA `0297c61070a76c620b4c40352d3d6278ca026a08` | PENDING
-- `docs/MK/MK_CIRP_ESTABLISHMENT_READINESS_GATE_REGISTER_V1.0.md` | source SHA `f6d580b2b82442d6f809c067cccd46896bcf3b8e` | PENDING
-- `docs/MK/MK_CIRP_ESTABLISHMENT_RESOLUTION_V1.0_SUBMISSION_DRAFT.md` | source SHA `f971796ab53e9ad1d5b07201e041ee8365399bc8` | PENDING
-- `docs/MK/MK_CIRP_FRAMEWORK_REVIEW_REPORT_V1.0_REVISION_1.md` | source SHA `ab1bdbf86ab359c7204e30218ce950dea13cec7f` | PENDING
-- `docs/MK/MK_CIRP_FRAMEWORK_V1.0_REVISION_1_REVIEW_DRAFT.md` | source SHA `6116bc79cbc8bb1fbcc9105be85b4eb63a3e3f0a` | PENDING
-- `docs/MK/MK_CIRP_IMPLEMENTATION_ROADMAP_V1.0.md` | source SHA `0ed9313d082e358e6a6c4e6bdc4001ca7d56c159` | PENDING
-- `docs/MK/MK_CIRP_OPERATIONAL_AUDIT_TEMPLATES_V1.0_REVIEW_DRAFT.md` | source SHA `c9019472a71f4dc4a4745379bd573bb0e464d2d7` | PENDING
-- `docs/MK/MK_CIRP_REGISTER_DATA_DICTIONARY_V1.0_REVIEW_DRAFT.md` | source SHA `da3a0452fa6d1721eb7f1dfbf10a1834e049fd87` | PENDING
-- `docs/MK/MK_GOVERNANCE_RATIFICATION_DECISION_MK-RAT-CG-001.md` | source SHA `8c7cdddd5b87369239ada4f9c3b96ed268aaafba` | PENDING
-- `docs/MK/MK_ONBOARDING_DECISION_MK-ONB-RS-001.md` | source SHA `325a399587f07fc4f95475db04d88cfad143fefa` | PENDING
-- `docs/MK/MK_UGF_001_UNIVERSAL_RESEARCH_FINDINGS_AND_GITHUB_PRESERVATION_FRAMEWORK_V1.0.md` | source SHA `dd8561a3a78ece6e285828a8059a49ec5836762e` | PENDING
-- `docs/MK/OBEJOSEMATRIX_CONSTITUENT_SYSTEM_EVIDENCE_AND_COMPLIANCE_AUDIT_V1.0.md` | source SHA `d90b27e1e73468c1602a807dc3717050b463a4a8` | PENDING
-- `docs/MK/RESEARCH_OPERATIONS_MANUAL_V1.0.md` | source SHA `57823948cbeacccb746353306901115e991748ec` | PENDING
-- `docs/MK/STAGE_1_INSTITUTIONAL_INVENTORY_RECONCILIATION_V1.0.md` | source SHA `5a69d7a0846d7e2bfdbdb0f0bf7aaeae5fae432b` | PENDING
-- `docs/MK/STAGE_3_CONSTITUENT_SYSTEMS_INTEGRATION_AND_COMPLIANCE_AUDIT_V1.0.md` | source SHA `9d03457a00fbaa68fc7d57a254a0d069440b1127` | PENDING
-- `docs/MK/UNIVERSAL_RESEARCH_FRAMEWORK_V1.0.md` | source SHA `445acd47eb78a9e616159b37f3dfc2154ad518db` | PENDING
-- `governance/MK-IMPLEMENTATION-APPROVAL-REGISTER.md` | source SHA `faf366463847e173e7ed88ff42003442ff6e5110` | PENDING
-- `governance/appointments/MK_MATRIX_1-8_GOVERNANCE_APPOINTMENT_AND_DELEGATION_CONTROL_REGISTER_V0.1_DRAFT.md` | source SHA `b96ed94445315820ea712a3daf3da9e45199fcb1` | PENDING
-- `governance/decisions/MK-GOV-DEC-2026-12-13-01-preserve-matrix8-content-matrix2.md` | source SHA `84509196480788f50506f6294759c1a0209b0ff6` | PENDING
-- `governance/decisions/MK-GOV-DEC-2026-12-14-01-establish-matrix-9.md` | source SHA `a3fba8eb454b0f21b0f9abe6941037c880ea966e` | PENDING
-- `governance/decisions/MK-GOV-DEC-2026-12-17-002-JK-INDEPENDENCE-RECONCILIATION.md` | source SHA `939641777cc8feecdceabd521a5dce323180039e` | PENDING
-- `governance/mk-consolidated-portfolio-report-template.md` | source SHA `f1277d93f86c9dd00dc9ed40a19dbf585089bc07` | PENDING
-- `governance/mk-coordination-decision-protocol.md` | source SHA `705fcb8ec4eb6aea48292ff44efb88e882ec4852` | PENDING
-- `governance/mk-coordination-governance-framework.md` | source SHA `d177cf2d632cf973190c01a66d47003a60c16385` | PENDING
-- `governance/mk-coordination-governor-role.md` | source SHA `f15b3cad21f04531acbe5ce1318a1ed6230627bb` | PENDING
-- `governance/mk-matrix-identity-and-code-standard.md` | source SHA `f03b561fb751e7534589c00eadcf17c0b38c3a97` | PENDING
-- `governance/mk-matrix-portfolio-validation-report.md` | source SHA `2b108d1658dd9ddc6276a7f6320f76e0572e8724` | PENDING
-- `governance/mk-portfolio-monitoring-procedure.md` | source SHA `493be32f2ca5ddb3fcc73af105f1c318056232bd` | PENDING
-- `governance/mk-research-record-control-architecture.md` | source SHA `60107e546fbdd1036afd72cdf8af80eef576e998` | PENDING
-- `governance/mk-research-submission-and-publication-procedure.md` | source SHA `751e683ebc1174d54ac25ca0c9c5831026e29ae6` | PENDING
-- `governance/mk-system-authority-and-delegation-instrument.md` | source SHA `7fc14b2cc87d76aeea7d9cfbcf939718dd7c165d` | PENDING
-- `governance/reconciliation/MK-PHASE-2-G1-CODE-4-5-6-SOURCE-RECONCILIATION-2026-12-17.md` | source SHA `526e8ac031eda7200081dc831dd571b48d465bad` | PENDING
-- `governance/reconciliation/mk-controlled-reconciliation-plan-2026-12-13.md` | source SHA `361c3006442c2adcf7304a0e06c1c3d3bfd9f3f4` | PENDING
-- `implementation/MK/MATRIX-01-09/MATRIX-01-IMPLEMENTATION.md` | source SHA `9481fae3c1637e84eb529eab60f0db56d8ec7954` | PENDING
-- `implementation/MK/MATRIX-01-09/MATRIX-02-IMPLEMENTATION.md` | source SHA `43b0c5d30110892570fa9b5496f354aa94b2db8b` | PENDING
-- `implementation/MK/MATRIX-01-09/MATRIX-03-IMPLEMENTATION.md` | source SHA `0499d2ee4aab2561164ceb73b395fd392b50a36f` | PENDING
-- `implementation/MK/MATRIX-01-09/MATRIX-04-IMPLEMENTATION.md` | source SHA `87214a4c226805d9bfd7822942119633b643e69b` | PENDING
-- `implementation/MK/MATRIX-01-09/MATRIX-05-IMPLEMENTATION.md` | source SHA `d317216179f6033ff7a50d4e2e68161942dc6627` | PENDING
-- `implementation/MK/MATRIX-01-09/MATRIX-06-IMPLEMENTATION.md` | source SHA `ec99304233f00f1f282a4b6494ab4f148e8b1f02` | PENDING
-- `implementation/MK/MATRIX-01-09/MATRIX-07-IMPLEMENTATION.md` | source SHA `045364e5d9aea6f0001be878b3ea22aa8f0a800c` | PENDING
-- `implementation/MK/MATRIX-01-09/MATRIX-08-IMPLEMENTATION.md` | source SHA `305404809ef92f0e77f6eca22801ed81dca6c3fc` | PENDING
-- `implementation/MK/MATRIX-01-09/MATRIX-09-IMPLEMENTATION.md` | source SHA `31438140a515a497001f1c2792cb0d12e1116050` | PENDING
-- `implementation/MK/MATRIX-01-IMPLEMENTATION.md` | source SHA `9481fae3c1637e84eb529eab60f0db56d8ec7954` | PENDING
-- `implementation/MK/MATRIX-02-IMPLEMENTATION.md` | source SHA `43b0c5d30110892570fa9b5496f354aa94b2db8b` | PENDING
-- `implementation/MK/MATRIX-03-IMPLEMENTATION.md` | source SHA `0499d2ee4aab2561164ceb73b395fd392b50a36f` | PENDING
-- `implementation/MK/MATRIX-04-IMPLEMENTATION.md` | source SHA `87214a4c226805d9bfd7822942119633b643e69b` | PENDING
-- `implementation/MK/MATRIX-05-IMPLEMENTATION.md` | source SHA `d317216179f6033ff7a50d4e2e68161942dc6627` | PENDING
-- `implementation/MK/MATRIX-06-IMPLEMENTATION.md` | source SHA `ec99304233f00f1f282a4b6494ab4f148e8b1f02` | PENDING
-- `implementation/MK/MATRIX-07-IMPLEMENTATION.md` | source SHA `045364e5d9aea6f0001be878b3ea22aa8f0a800c` | PENDING
-- `implementation/MK/MATRIX-08-IMPLEMENTATION.md` | source SHA `305404809ef92f0e77f6eca22801ed81dca6c3fc` | PENDING
-- `implementation/MK/MATRIX-09-IMPLEMENTATION.md` | source SHA `31438140a515a497001f1c2792cb0d12e1116050` | PENDING
-- `implementation/MK/MK-DEPENDENCY-REGISTER.md` | source SHA `1525e7a765b3bea557149ca0115cbac8fac0d130` | PENDING
-- `implementation/MK/MK-IMPLEMENTATION-MASTER-PLAN.md` | source SHA `e3d45871f129ee334a58a86b6cb516bf0e24ff02` | PENDING
-- `implementation/MK/MK-IMPLEMENTATION-ROADMAP.md` | source SHA `e824ee7c536e7db53dc01b33170ec4fe87ca43ac` | PENDING
-- `implementation/MK/MK-MASTER-RECTIFICATION-REGISTER.md` | source SHA `645ad27acbb6ce5767971aeb47a72670147c06be` | PENDING
-- `implementation/MK/MK-PERFORMANCE-DASHBOARD.md` | source SHA `b18ff52b79074a97fdab3f3d07115f658373cf46` | PENDING
-- `implementation/MK/README.md` | source SHA `00a6bc0b315897ee43e591eaf861ea9bc1ac16fc` | PENDING
-- `integrations/jotform/mk-jotform-integration-specification-v1.0.md` | source SHA `4f7d8a508e88d487e35989f8ac83733d2e241395` | PENDING
-- `operations/MK-GATE-0-MATRIX-BASELINE-INSPECTION-AND-GAP-REPORT-V1.0.md` | source SHA `e8cd6efb224fd28034b95f58f7180021e088b075` | PENDING
-- `operations/MK-MATRIX-IMPLEMENTATION-PROGRAMME-V1.0.md` | source SHA `55fdf5bfe7e617b22354fc90218e50629241705f` | PENDING
-- `registers/mk-jotform-asset-register-v1.0.md` | source SHA `553667db81c5673744faaf608e8a666746917d27` | PENDING
-- `registers/mk-matrix-contact-representation-register.md` | source SHA `4783e6a4278755e44ee3c375dc7acbc8b20f0d9b` | PENDING
-- `registers/mk-matrix-portfolio-monitoring-register.md` | source SHA `14a5130f607e06679188da29ff253e4e88ef9e07` | PENDING
-- `registers/mk-matrix2-matrix8-source-recovery-register.md` | source SHA `e97769732a10922ab36fb8b93179f49121f2a723` | PENDING
-- `registers/mk-project-identification-register.md` | source SHA `bee2c2877eaa6c138be6be65641588267c247a3c` | PENDING
-- `registers/mk-research-output-register.md` | source SHA `c444186027c91f0c6cdb553be125b465764a51ca` | PENDING
-- `schemas/mk-research-record-metadata-schema.yaml` | source SHA `102863f180ee96075d1c20ef2aec2e75246babec` | PENDING
-- `scripts/build_mk_documents.py` | source SHA `62e4cbc30d89958889b287b1cb4381093978b4aa` | PENDING
+A complete RAID111 Git tree scan found 137 files whose paths contain MK/CIRP identifiers. After selecting MK system, MK-CIRP, MK governance, implementation, audit, operations, register, schema and build-tool paths (excluding unrelated project files that merely mention MK), 117 relevant files were identified: **111 provisionally eligible non-constitutional files and 6 excluded constitutional/constitutionally sensitive files**.
 
-## Excluded constitutional / constitutionally sensitive files (6)
-- `audit/MK-CIRP/MK-CIRP-CHARTER-DRAFT.md` | source SHA `5517785c6ee17ae06ae1d68710de75ad09e69c0b` | EXCLUDED
-- `docs/MK/CONSTITUTION_V1.0_RATIFIED.md` | source SHA `a16d3a818d0e7b79ef222dc53713b646223cd46e` | EXCLUDED
-- `docs/MK/INDEPENDENT_COMPLIANCE_AND_AUDIT_CHARTER_V1.0_DRAFT.md` | source SHA `4d7f9470968b86a5419377ee1c46fe71cfaa55b0` | EXCLUDED
-- `docs/MK/INDEPENDENT_COMPLIANCE_AND_AUDIT_CHARTER_V1.0_RATIFIED.md` | source SHA `2d1e269bc98c56793f19cbbd4f08109204f2ce65` | EXCLUDED
-- `governance/proposals/MK-CONSTITUTION-CLOSED-PORTFOLIO-AMENDMENT-PROPOSAL-V1.1.md` | source SHA `16524affbe082f3d131b97fdeba194d63033be56` | EXCLUDED
-- `governance/reconciliation/RAID111-MK-CONSTITUTIONAL-AUTHORITY-RECONCILIATION-V1.0.md` | source SHA `0a838adb8fa74331408980107df6bc8ea8464ecb` | EXCLUDED
+The eligible set includes the core MK-CIRP docs and related non-constitutional MK governance/implementation records. Some records that refer to MATRIX 9 or JK are retained as historical MK decision/reconciliation records; this does not extend MK-CIRP mandatory audit jurisdiction to JK.
 
-**Controls:** preserve exact source text and source SHA; preserve source history; no source deletion; preserve draft/ratified labels; classify uncertain constitutional material as excluded pending separate review; destination becomes canonical item-by-item only after byte-equivalent content and destination blob verification.
+## Destination verification
+
+As of this inventory revision, **24 of 111 eligible source files** have exact matching Git blob SHAs somewhere in the Luffy migration branch. This is content-addressed verification of those 24 items. **87 eligible files remain pending transfer or destination verification.**
+
+The 24 verified source/destination matches are:
+- `MK-SYSTEM.md`
+- `audit/MK-CIRP/AUDIT-PLAN-TEMPLATE.md`
+- `audit/MK-CIRP/FINDING-AND-CORRECTIVE-ACTION-TEMPLATE.md`
+- `audit/MK-CIRP/README.md`
+- `audit/MK-FULL-SYSTEM-SCREENING-AND-RECTIFICATION-REPORT-2026-12-17.md`
+- `docs/MK/APPOINTMENT_AND_DELEGATION_REGISTERS_V1.0_APPROVED_TEMPLATES.md`
+- `docs/MK/APPOINTMENT_AND_DELEGATION_REGISTERS_V1.0_TEMPLATES.md`
+- `docs/MK/CENTRAL_EXECUTIVE_SECRETARIAT_PROCEDURES_V1.0_DRAFT.md`
+- `docs/MK/CENTRAL_GOVERNANCE_AND_ORGANIZATIONAL_STRUCTURE_V1.0_DRAFT.md`
+- `docs/MK/MK_CIRP_AUDIT_MANUAL_V1.0_REVIEW_DRAFT.md`
+- `docs/MK/MK_CIRP_AUDIT_UNIVERSE_REGISTER_V1.0_REVIEW_DRAFT.md`
+- `docs/MK/MK_CIRP_CONTROLLED_AUDIT_REGISTERS_V1.0_REVIEW_DRAFT.md`
+- `docs/MK/MK_CIRP_DECISION_MK-CIRP-DEC-001.md`
+- `docs/MK/MK_CIRP_DECISION_MK-CIRP-DEC-002.md`
+- `docs/MK/MK_CIRP_DIVISION_MANDATES_V1.0_CONSOLIDATED_APPROVAL_DRAFT.md`
+- `docs/MK/MK_CIRP_DIVISION_MANDATES_V1.0_REVIEW_DRAFT.md`
+- `docs/MK/MK_CIRP_ESTABLISHMENT_BLUEPRINT_V1.0_REVIEW_DRAFT.md`
+- `docs/MK/MK_CIRP_ESTABLISHMENT_READINESS_GATE_REGISTER_V1.0.md`
+- `docs/MK/MK_CIRP_ESTABLISHMENT_RESOLUTION_V1.0_SUBMISSION_DRAFT.md`
+- `docs/MK/MK_CIRP_FRAMEWORK_REVIEW_REPORT_V1.0_REVISION_1.md`
+- `docs/MK/MK_CIRP_FRAMEWORK_V1.0_REVISION_1_REVIEW_DRAFT.md`
+- `docs/MK/MK_CIRP_IMPLEMENTATION_ROADMAP_V1.0.md`
+- `docs/MK/MK_CIRP_OPERATIONAL_AUDIT_TEMPLATES_V1.0_REVIEW_DRAFT.md`
+- `docs/MK/MK_CIRP_REGISTER_DATA_DICTIONARY_V1.0_REVIEW_DRAFT.md`
+
+## Excluded instruments (6)
+
+The following source items are excluded from the Luffy migration under the user's instruction:
+- `audit/MK-CIRP/MK-CIRP-CHARTER-DRAFT.md` — constitutionally sensitive charter draft.
+- `docs/MK/CONSTITUTION_V1.0_RATIFIED.md` — MK Constitution.
+- `docs/MK/INDEPENDENT_COMPLIANCE_AND_AUDIT_CHARTER_V1.0_DRAFT.md` — constitutional charter draft.
+- `docs/MK/INDEPENDENT_COMPLIANCE_AND_AUDIT_CHARTER_V1.0_RATIFIED.md` — ratified constitutional charter.
+- `governance/proposals/MK-CONSTITUTION-CLOSED-PORTFOLIO-AMENDMENT-PROPOSAL-V1.1.md` — constitutional amendment proposal.
+- `governance/reconciliation/RAID111-MK-CONSTITUTIONAL-AUTHORITY-RECONCILIATION-V1.0.md` — constitutional authority reconciliation.
+
+The MK-CIRP charter draft was already present in an earlier Luffy working copy before this corrected exclusion pass. It is not accepted as part of the canonical non-constitutional migration package and must remain excluded/quarantined from the active package.
+
+## Verification controls
+
+- Preserve RAID111 source files and commit history; no deletion or rewrite.
+- Preserve source paths, source revisions and blob SHAs.
+- Do not copy constitutional instruments into the canonical Luffy package.
+- Preserve each document's actual draft, review, approved or ratified status; repository migration does not change approval status.
+- Mark an item migrated only after its exact content is present in Luffy and destination SHA is recorded.
+- Luffy is canonical for an item only after its item-level verification.
+- Any uncertain constitutional classification remains excluded pending a separate review.
+
+**Completion gate:** 111 eligible items must be reconciled; 6 exclusions must remain outside the canonical package; all destination content and provenance must be verified; then the migration PR may be reviewed for merge. Until then, migration status remains IN PROGRESS.
