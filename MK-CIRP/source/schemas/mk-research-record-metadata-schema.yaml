@@ -1,0 +1,42 @@
+# Documentation schema for MK research records.
+# This is a human-readable control schema, not an executable validation contract.
+research_id: "MK-RES-YYYY-NNN"
+project_id: ""
+title: ""
+commissioning_instruction_ref: ""
+commissioned_at: ""
+research_commander: "MK_SYSTEM"
+originating_system_id: ""       # MATRIX_1 ... MATRIX_9 or UNCONFIRMED
+originating_system_name: ""
+participating_system_ids: []
+participation_scope_refs: []
+research_lead: "not_designated"
+reviewer: "pending"
+research_question: ""
+scope: ""
+exclusions: []
+methodology: ""
+jurisdiction: ""
+discipline: ""
+sensitivity: "internal"         # public, internal, confidential, restricted
+research_status: "registered"   # proposed, registered, in_progress, analysis_complete, under_review, completed, deferred, cancelled
+evidence_status: "unverified"   # unverified, partially_verified, verified, conflicting, inaccessible
+approval_status: "pending"      # not_required, pending, proposed, approved, rejected, withdrawn, unknown
+repository_status: "registered" # not_registered, registered, handover_pending, submitted_unverified, verified_in_branch, merged, archived
+repository:
+  name: "obedokinyi168-lgtm/Raid111"
+  canonical_path: ""
+  branch: ""
+  pull_request_url: ""
+  commit_sha: ""
+  verified_by: ""
+  verified_at: ""
+sources: []
+deliverables: []
+ethics_rights_privacy_review: "pending"
+limitations: []
+decisions: []
+next_actions: []
+created_at: ""
+updated_at: ""
+change_history: []
