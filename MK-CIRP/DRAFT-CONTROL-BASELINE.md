@@ -2,7 +2,7 @@
 
 **Control ID:** MK-CIRP-LUFFY-BASELINE-001  
 **Version:** 0.1.0-draft (status preserved)  
-**Migration status:** 111/111 non-constitutional source items verified on migration branch; publication pending PR #2 merge.
+**Migration status:** 111/111 non-constitutional source items verified and published on main.
 
 ## Repository and authority direction
 
